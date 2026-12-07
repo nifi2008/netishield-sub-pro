@@ -17,8 +17,8 @@
     },
     "4.txt": {
       "firstUpdated": "2026-11-11T21:53:46.013Z",
-      "lastUpdated": "2026-12-02T08:31:48.712Z",
-      "configCount": 170
+      "lastUpdated": "2026-12-07T23:57:23.707Z",
+      "configCount": 86
     },
     "5.txt": {
       "firstUpdated": "2026-11-12T11:27:49.455Z",
@@ -36,6 +36,6 @@
       "configCount": 87
     }
   },
-  "lastFile": "3.txt",
-  "lastUpdated": "2026-12-07T01:27:04.535Z"
+  "lastFile": "4.txt",
+  "lastUpdated": "2026-12-07T23:57:23.707Z"
 }
