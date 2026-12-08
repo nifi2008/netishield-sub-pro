@@ -1,3 +1,12 @@
+<!-- project-overview -->
+
+> **مدیریت و انتشار خودکار ساب‌لینک‌های V2Ray از طریق ربات تلگرام و GitHub Actions.**
+>
+> **فناوری‌ها:** Node.js · Telegram Bot API · GitHub Actions  
+> **وضعیت:** مخزن اصلی مدیریت ساب‌لینک
+
+---
+
 <div align="center">
 
 # 🏴‍☠️ NetiShield Manager
@@ -6,9 +15,9 @@
 
 [
 
-![Workflow](https://github.com/OWNER/REPO/actions/workflows/run-manager.yml/badge.svg)
+![Workflow](https://github.com/nifi2008/netishield-sub-pro/actions/workflows/run-manager.yml/badge.svg)
 
-](https://github.com/OWNER/REPO/actions/workflows/run-manager.yml)
+](https://github.com/nifi2008/netishield-sub-pro/actions/workflows/run-manager.yml)
 
 
 ![Node](https://img.shields.io/badge/Node.js-22-339933?logo=node.js&logoColor=white)
