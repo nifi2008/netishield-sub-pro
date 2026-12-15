@@ -1,15 +1,16 @@
 {
   "chatId": "-1002876391355",
-  "messageId": 4773,
+  "messageId": 4774,
   "mode": "classic",
   "summary": {
-    "updatedFile": "3.txt",
-    "totalConfigs": 162,
+    "updatedFile": "4.txt",
+    "totalConfigs": 400,
     "counts": {
-      "ss": 114,
-      "vless": 46,
-      "hysteria2": 2
+      "vless": 279,
+      "ss": 103,
+      "trojan": 6,
+      "hysteria2": 12
     }
   },
-  "updatedAt": "2026-12-14T06:40:51.031Z"
+  "updatedAt": "2026-12-15T02:48:16.137Z"
 }
