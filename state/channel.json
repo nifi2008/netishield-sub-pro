@@ -1,14 +1,14 @@
 {
   "chatId": "-1002876391355",
-  "messageId": 4812,
+  "messageId": 4814,
   "mode": "classic",
   "summary": {
-    "updatedFile": "4.txt",
-    "totalConfigs": 223,
+    "updatedFile": "5.txt",
+    "totalConfigs": 247,
     "counts": {
-      "vless": 202,
-      "ss": 21
+      "vless": 107,
+      "ss": 140
     }
   },
-  "updatedAt": "2026-12-31T20:05:27.847Z"
+  "updatedAt": "2026-12-31T22:46:22.192Z"
 }
